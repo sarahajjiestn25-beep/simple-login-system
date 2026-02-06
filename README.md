@@ -6,23 +6,24 @@ This project demonstrates basic frontend authentication UI with simple client-si
 
 ---
 
-## 🚀 Features
-
-- Responsive login form UI  
-- Clean and modern design  
-- Show / hide password functionality  
-- Basic form validation using JavaScript  
-- User-friendly input fields and buttons  
-
----
+## 📌 Description
+This project is a front-end authentication interface that allows users to:
+- Login with email and password  
+- Register with username, email, and password  
+- Switch between Login and Register forms using JavaScript animations  
 
 ## 🛠️ Technologies Used
-
 - HTML5  
 - CSS3  
-- JavaScript (Vanilla)
+- JavaScript (Vanilla JS)  
+- Visual Studio Code  
 
----
+## ✨ Features
+- Responsive design  
+- Animated form switching (Login ↔ Register)  
+- User-friendly interface  
+- Input validation using HTML5  
 
 ## 📂 Project Structure
+
 
